@@ -7,16 +7,16 @@ user-guide-description: Découvrez comment utiliser Cloud Manager pour auto-gé
 feature-set: Experience Manager Cloud Manager, Experience Manager
 feature: Cloud Manager
 role: Admin
-source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
+source-git-commit: 926226d135d82a2176aba41410ead98d0f3b5ec4
 workflow-type: tm+mt
-source-wordcount: '342'
+source-wordcount: '343'
 ht-degree: 85%
 ---
 
 # Documentation de Cloud Manager {#content}
 
 + [Cloud Manager pour AMS](/help/introduction.md)
-+ [Experience Hub](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/experience-hub/experience-hub)
++ [Experience Hub](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/experience-hub/experience-hub)
 + Vue d’ensemble {#overview}
   + [Concepts clés](/help/overview/key-concepts.md)
   + [Parcours d’utilisateur ou d’utilisatrice](/help/overview/user-journey.md)
@@ -76,6 +76,7 @@ ht-degree: 85%
 + Notes de mise à jour {#release-notes}
   + [En cours](/help/release-notes/current.md)
   + 2026 {#rn-2026}
+    + [2026.11.0](/help/release-notes/2026/2026-11-0.md)
     + [2026.10.0](/help/release-notes/2026/2026-10-0.md)
     + [2026.9.0](/help/release-notes/2026/2026-9-0.md)
     + [2026.8.0](/help/release-notes/2026/2026-8-0.md)
