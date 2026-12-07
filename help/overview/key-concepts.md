@@ -16,11 +16,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: 628eceafe63153d64151937df85937135bdc8e7b
 workflow-type: tm+mt
-source-wordcount: 421
+source-wordcount: '421'
 ht-degree: 60%
-
 ---
-
 # Concepts clés {#key-concepts}
 
 Cloud Manager englobe de nombreux concepts et termes. Cet article résume certains des concepts les plus importants à connaître lorsque vous commencez à utiliser Cloud Manager.
@@ -33,7 +31,7 @@ Exemple d’application : [WKND, une application fictive dédiée aux loisirs](
 
 ## Artefact {#artifact}
 
-Un artefact est une unité déployable et est le résultat d’un processus de création qui transforme le code source en une seule unité. Par exemple, un fichier Zip contenant le code source.
+Un artefact est une unité déployable et est le résultat d’un processus de création qui transforme le code source en une seule unité. Par exemple, un fichier .zip contenant le code source.
 
 ## Référentiel d’artefacts {#artifact-repository}
 
@@ -41,7 +39,7 @@ Un référentiel d’artefacts est un emplacement de stockage où sont enregistr
 
 ## Environnement {#environment}
 
-Un environnement est un cluster unique de machines virtuelles au sein d’un [programme](#program). Pour AEM, cela comporte une instance de création (éventuellement avec une instance de création Cold Standby supplémentaire), zéro, une ou plusieurs instances de publication, une ou plusieurs instances du Dispatcher et un équilibreur de charge.
+Un environnement est un cluster unique de machines virtuelles au sein d’un [programme](#program). Pour AEM, cela comporte une instance de création (éventuellement avec une instance de création Cold Standby supplémentaire), zéro, une ou plusieurs instances de publication, une ou plusieurs instances du Dispatcher et une répartition de charge.
 
 ## Référentiel Git {#git-repository}
 
@@ -61,7 +59,7 @@ Un pipeline est un ensemble d’étapes de déploiement exécutées en séquence
 
 ## Produit {#product}
 
-Un produit est un ensemble spécifique de fonctionnalités au sein d’une [solution](#solution) autorisée par une organisation. Au sein d’une organisation[&#128279;](#program) différents programmes ont droit à différents ensembles de produits, tels qu’AEM Sites, AEM Assets ou AEM Forms.
+Un produit est un ensemble spécifique de fonctionnalités au sein d’une [solution](#solution) autorisée par une organisation. Au sein d’une organisation, différents [programmes](#program) ont droit à différents ensembles de produits, tels qu’AEM Sites, AEM Assets ou AEM Forms.
 
 ## Programme {#program}
 
